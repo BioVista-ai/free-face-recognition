@@ -185,25 +185,6 @@ The repository's original documentation includes example response screenshots:
 
 ---
 
-## Gradio Demo
-
-A Gradio demo is included to provide a graphical interface for trying the SDK.
-
-### Run the demo
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/viante-ai/face-recognition-sdk.git
-```
-
-**2. Install the Python dependencies**
-
-```bash
-cd face-recognition-sdk
-pip install -r requirement.txt
-```
-
 ## Python API Example
 
 The following example demonstrates how to submit an image to the face-detection endpoint using Python and the `requests` library.
