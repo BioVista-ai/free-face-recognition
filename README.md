@@ -204,17 +204,6 @@ cd face-recognition-sdk
 pip install -r requirement.txt
 ```
 
-**3. Start the Gradio application**
-
-```bash
-cd gradio
-python app.py
-```
-
-Follow the URL printed in the terminal to open the Gradio interface.
-
----
-
 ## Python API Example
 
 The following example demonstrates how to submit an image to the face-detection endpoint using Python and the `requests` library.
