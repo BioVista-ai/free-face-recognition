@@ -76,7 +76,7 @@ The requirements above reflect the installation information supplied with this p
 
 Download the on-premises server installer:
 
-**[Download VianteAI On-Premises Server Installer](https://drive.google.com/file/d/1FKRl-xiN0cUbMT9AebDgXUAfBTkjNPp0/view?usp=drive_link)**
+**[Download VianteAI On-Premises Server Installer](https://drive.google.com/file/d/1B58W9U-7ctgAyOICUtXP8OQ4jqaz1iRH/view?usp=drive_link)**
 
 > **Installation recommendation**
 >
