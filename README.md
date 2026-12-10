@@ -79,8 +79,6 @@ Download the on-premises server installer:
 **[Download VianteAI On-Premises Server Installer](https://drive.google.com/file/d/1B58W9U-7ctgAyOICUtXP8OQ4jqaz1iRH/view?usp=drive_link)**
 
 > **Installation recommendation**
->
-> Close other applications before starting the installation. The original installation instructions recommend installing the SDK shortly after restarting Windows to reduce the chance of interference from other running applications.
 
 ### 2. Install the server
 
