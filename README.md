@@ -4,7 +4,7 @@
 
 **On-premises face detection, facial attribute analysis, and 1:1 face verification for Windows.**
 
-[Website](https://viante.ai/) · [GitHub Repository](https://github.com/viante-ai/face-recognition-sdk)
+[Website](https://viante.tech/) · [GitHub Repository](https://github.com/viante-ai/face-recognition-sdk)
 
 </div>
 
@@ -286,6 +286,6 @@ Biometric data is sensitive. Ensure that your deployment and use of face recogni
 
 **VianteAI — On-Premises Face Recognition Technology**
 
-[Website](https://viante.ai/) · [GitHub](https://github.com/viante-ai/face-recognition-sdk)
+[Website](https://viante.tech/) · [GitHub](https://github.com/viante-ai/face-recognition-sdk)
 
 </div>
