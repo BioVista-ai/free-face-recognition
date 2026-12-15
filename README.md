@@ -1,10 +1,10 @@
 <div align="center">
 
-# VianteTech Open-Source Face Recognition SDK
+# biovistaTech Open-Source Face Recognition SDK
 
 **On-premises face detection, facial attribute analysis, and 1:1 face verification for Windows.**
 
-[Website](https://viante.tech/) · [GitHub Repository](https://github.com/viante-ai/face-recognition-sdk)
+[Website](https://biovista.tech/) · [GitHub Repository](https://github.com/biovista-ai/face-recognition-sdk)
 
 </div>
 
@@ -12,7 +12,7 @@
 
 ## Overview
 
-The **VianteTech Face Recognition SDK** provides HTTP API endpoints for face detection, facial attribute analysis, and face matching. It is designed for on-premises deployment, allowing image processing to run on your own server.
+The **biovistaTech Face Recognition SDK** provides HTTP API endpoints for face detection, facial attribute analysis, and face matching. It is designed for on-premises deployment, allowing image processing to run on your own server.
 
 **It provides face attributes like Age, Gender, emotion, glasses, mask, headphone and so on. Also, use the SDK to compare two face images and receive a similarity result that can be evaluated against thresholds appropriate for your application.**
 
@@ -27,16 +27,6 @@ The **VianteTech Face Recognition SDK** provides HTTP API endpoints for face det
 > **Privacy and deployment note**
 >
 > When deployed and configured entirely within your own environment, image processing can remain on your infrastructure. Your application’s network configuration, logging, backups, and any integrations determine whether data is transmitted elsewhere.
-
-## Face Recognition Technology Evaluation (FRTE)
-
-### 1:1 Verification Ranked Top 1
-
-The project README includes the following FRTE 1:1 verification leaderboard result:
-
-<img width="100%" alt="VianteTech FRTE 1:1 verification leaderboard result" src="https://github.com/user-attachments/assets/9b4c92f3-ad4d-4f2b-9338-9da30dee5dbe" />
-
-*Refer to the benchmark source and evaluation conditions when interpreting leaderboard results. Performance can vary depending on the dataset, evaluation protocol, and deployment environment.*
 
 ---
 
@@ -76,7 +66,7 @@ The requirements above reflect the installation information supplied with this p
 
 Download the on-premises server installer:
 
-**[Download VianteTech On-Premises Server Installer](https://drive.google.com/file/d/1B58W9U-7ctgAyOICUtXP8OQ4jqaz1iRH/view?usp=drive_link)**
+**[Download biovistaTech On-Premises Server Installer](https://drive.google.com/file/d/1B58W9U-7ctgAyOICUtXP8OQ4jqaz1iRH/view?usp=drive_link)**
 
 > **Installation recommendation**
 
@@ -86,13 +76,13 @@ Download the on-premises server installer:
 2. Follow the on-screen installation instructions.
 3. Allow the installation process to complete.
 
-<img width="500" alt="VianteTech server installer" src="https://github.com/user-attachments/assets/f39f60c9-4dd1-4fa0-b576-4da6bd55a96f" />
+<img width="500" alt="biovistaTech server installer" src="https://github.com/user-attachments/assets/f39f60c9-4dd1-4fa0-b576-4da6bd55a96f" />
 
 ### 3. Verify the server
 
-Open Windows Task Manager and check that the VianteTech server process or service is running.
+Open Windows Task Manager and check that the biovistaTech server process or service is running.
 
-<img width="100%" alt="VianteTech server process in Windows Task Manager" src="https://github.com/user-attachments/assets/b3cf3d57-1830-491b-9005-ef8fcd06adf0" />
+<img width="100%" alt="biovistaTech server process in Windows Task Manager" src="https://github.com/user-attachments/assets/b3cf3d57-1830-491b-9005-ef8fcd06adf0" />
 
 Once the server is running, the API endpoints documented below are available at:
 
@@ -190,7 +180,7 @@ The following example demonstrates how to submit an image to the face-detection 
 ### Prerequisites
 
 - Python 3.6 or later
-- The VianteTech server installed and running
+- The biovistaTech server installed and running
 - The `requests` package
 
 Install the dependency:
@@ -260,7 +250,7 @@ The request format must follow the endpoint's documented input requirements.
 
 A typical integration follows this sequence:
 
-1. Install and start the VianteTech server on the target Windows machine.
+1. Install and start the biovistaTech server on the target Windows machine.
 2. Send an image to the appropriate API endpoint.
 3. Receive and parse the JSON response.
 4. Use the returned face information or matching result in your application.
@@ -284,8 +274,8 @@ Biometric data is sensitive. Ensure that your deployment and use of face recogni
 
 <div align="center">
 
-**VianteTech — On-Premises Face Recognition Technology**
+**biovistaTech — On-Premises Face Recognition Technology**
 
-[Website](https://viante.tech/) · [GitHub](https://github.com/viante-ai/face-recognition-sdk)
+[Website](https://biovista.tech/) · [GitHub](https://github.com/biovista-ai/face-recognition-sdk)
 
 </div>
