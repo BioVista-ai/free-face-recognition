@@ -4,7 +4,7 @@
 
 **On-premises face detection, facial attribute analysis, and 1:1 face verification for Windows.**
 
-[Website](https://biovista.tech/) · [GitHub Repository](https://github.com/biovista-ai/face-recognition-sdk)
+[GitHub Repository](https://github.com/biovista-ai/face-recognition-sdk)
 
 </div>
 
