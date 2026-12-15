@@ -276,6 +276,6 @@ Biometric data is sensitive. Ensure that your deployment and use of face recogni
 
 **biovistaTech — On-Premises Face Recognition Technology**
 
-[Website](https://biovista.tech/) · [GitHub](https://github.com/biovista-ai/face-recognition-sdk)
+[GitHub](https://github.com/biovista-ai/face-recognition-sdk)
 
 </div>
