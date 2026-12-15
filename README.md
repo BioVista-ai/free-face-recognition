@@ -4,8 +4,6 @@
 
 **On-premises face detection, facial attribute analysis, and 1:1 face verification for Windows.**
 
-[GitHub Repository](https://github.com/biovista-ai/face-recognition-sdk)
-
 </div>
 
 ---
@@ -277,7 +275,5 @@ Biometric data is sensitive. Ensure that your deployment and use of face recogni
 <div align="center">
 
 **biovista-ai — On-Premises Face Recognition Technology**
-
-[GitHub](https://github.com/biovista-ai/face-recognition-sdk)
 
 </div>
