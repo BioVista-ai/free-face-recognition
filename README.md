@@ -76,12 +76,14 @@ Download the on-premises server installer:
 2. Follow the on-screen installation instructions.
 3. Allow the installation process to complete.
 
+<img width="506" height="394" alt="Screenshot 2026-12-15 065440" src="https://github.com/user-attachments/assets/30212fa4-1e53-4745-9479-1d05310d2685" />
 
 
 ### 3. Verify the server
 
 Open Windows Task Manager and check that the biovista-ai server process or service is running.
 
+<img width="964" height="642" alt="Screenshot 2026-12-15 065532" src="https://github.com/user-attachments/assets/43ccf8dc-1ec2-4a69-8027-490c429b658f" />
 
 
 Once the server is running, the API endpoints documented below are available at:
